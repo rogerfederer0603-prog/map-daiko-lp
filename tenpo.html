@@ -591,6 +591,18 @@ details.addon .a p+p{margin-top:10px}
 .tantou b{color:var(--green-deep);font-weight:700}
 .safety{margin-top:24px;border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:#3d463c}
 .safety b{color:var(--green-deep);font-weight:700}
+.promise{list-style:none;counter-reset:pr;margin-top:12px}
+.promise li{counter-increment:pr;position:relative;padding:10px 0 10px 38px;border-top:1px dashed var(--line)}
+.promise li:first-child{border-top:none}
+.promise li::before{content:counter(pr);position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:50%;background:var(--green-deep);color:#fff;font-size:13px;font-weight:700;text-align:center;line-height:26px}
+.promise li b{display:block;color:var(--ink);font-size:15px}
+.kyokasho{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px 26px}
+.kyokasho h2{font-family:'Noto Serif JP',serif;font-size:19px;font-weight:600;margin-bottom:10px;letter-spacing:.03em}
+.kyokasho p{font-size:14px;color:#3d463c;margin-bottom:10px}
+.kyokasho ul{font-size:14px;padding-left:1.2em;margin-bottom:14px;color:#3d463c}
+.kyokasho a.dl{display:inline-block;border:1.5px solid var(--green-deep);color:var(--green-deep);border-radius:6px;padding:10px 18px;font-weight:700;text-decoration:none}
+.fv-sub{margin-top:8px;font-size:13px}
+.fv-sub a{color:var(--green-deep)}
 
 /* 流れ */
 .steps{list-style:none;counter-reset:s}
@@ -633,7 +645,7 @@ header nav a{margin-left:18px}header nav a:first-child{margin-left:0}.nav-sp{dis
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FVB5EWHL50"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-FVB5EWHL50");</script>
-  <script>document.addEventListener("click",function(e){if(!e.target||!e.target.closest)return;var p=location.pathname,en=p.indexOf("partner")>-1?"partner":p.indexOf("tenpo")>-1?"tenpo":"other";var f=e.target.closest('a[href*="forms.gle"]');if(f){var pos=f.closest(".sticky")?"sticky":f.closest(".cta-row")?"fv":f.closest(".cta")?"bottom":"text";if(typeof gtag==="function"){gtag("event","form_click",{link_url:f.href,cta_text:(f.textContent||"").trim().slice(0,90),page_path:p,entry:en,cta_position:pos,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","form_click");clarity("set","entry",en);clarity("set","cta_position",pos);}return;}var m=e.target.closest('a[href^="mailto:"]');if(m){if(typeof gtag==="function"){gtag("event","mail_click",{link_url:m.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","mail_click");}}});</script>
+  <script>document.addEventListener("click",function(e){if(!e.target||!e.target.closest)return;var p=location.pathname,en=p.indexOf("partner")>-1?"partner":p.indexOf("tenpo")>-1?"tenpo":"other";var f=e.target.closest('a[href*="forms.gle"]');if(f){var pos=f.closest(".sticky")?"sticky":f.closest(".cta-row")?"fv":f.closest(".cta")?"bottom":"text";if(typeof gtag==="function"){gtag("event","form_click",{link_url:f.href,cta_text:(f.textContent||"").trim().slice(0,90),page_path:p,entry:en,cta_position:pos,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","form_click");clarity("set","entry",en);clarity("set","cta_position",pos);}return;}var d=e.target.closest('a[href$=".pdf"]');if(d){if(typeof gtag==="function"){gtag("event","doc_download",{link_url:d.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","doc_download");}return;}var m=e.target.closest('a[href^="mailto:"]');if(m){if(typeof gtag==="function"){gtag("event","mail_click",{link_url:m.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","mail_click");}}});</script>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y23d0knn8z");</script>
 </head>
@@ -655,6 +667,7 @@ header nav a{margin-left:18px}header nav a:first-child{margin-left:0}.nav-sp{dis
     <div class="cta-row" id="fv-cta">
       <a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener">無料の現状チェックを申し込む</a>
       <p class="micro">フォームは1分で終わります。医院名・店名を教えていただければ、プロフィールを拝見して「直すべき点」を2営業日以内にメールで返します。営業電話はしません。</p>
+      <p class="fv-sub"><a href="assets/googlemap_kyokasho.pdf" target="_blank" rel="noopener">まず自分で直したい方へ：Googleマップの教科書（無料・PDF）</a></p>
     </div>
   </div>
 </div>
@@ -741,8 +754,14 @@ header nav a{margin-left:18px}header nav a:first-child{margin-left:0}.nav-sp{dis
         </ul>
       </div>
       <div class="safety">
-        <b>お約束すること：</b>投稿が毎週出て、口コミに返信があり、情報が埋まっている状態を、毎週保ちます。順位はGoogleが決めるので、順位の動きは月次レポートでそのままお見せします。<br><br>
-        <b>お預かりしないもの：</b>アカウントの所有権はお客様のままです。当方は運用の権限だけをお預かりします。解約されても、アカウントも口コミもすべてお客様に残ります。
+        <b>5つのお約束</b>
+        <ol class="promise">
+          <li><b>承認のない投稿と返信は出しません</b>だから、お店の考えと違う文が勝手に載ることはありません。</li>
+          <li><b>順位の約束はしません</b>順位はGoogleが決めます。だから、約束するのは中身のほうです。毎週の投稿と口コミへの返信を続け、情報を埋めた状態を保ちます。順位の動きは、月次レポートでそのままお見せします。</li>
+          <li><b>アカウントの所有権を預かりません</b>だから、所有権はずっとお客様のままです。当方が持つのは運用の権限だけです。解約されても、アカウントも口コミもすべてお客様に残ります。</li>
+          <li><b>契約で縛りません</b>だから、合わなければやめられます。1か月単位で、最低契約期間も違約金もありません。前月末までにご連絡いただければ、その月の末日で終わります。</li>
+          <li><b>低評価の口コミを放っておきません</b>だから、新着の口コミすべてに返信文を作ります。厳しい口コミほど、言い返さずに、読んでいる次のお客様に向けて書きます。</li>
+        </ol>
       </div>
     </div>
       <div class="tantou">
@@ -904,6 +923,22 @@ header nav a{margin-left:18px}header nav a:first-child{margin-left:0}.nav-sp{dis
       <summary>どんな業種に対応していますか？</summary>
       <div class="a">お客様が来る医院・お店全般です（医院・歯科・治療院・飲食・美容・小売など）。なお、すでに運用中の店舗と同一エリア・同一業種のご依頼は、利益相反になるためお断りする場合があります。</div>
     </details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kyokasho" id="kyokasho">
+      <h2>まず自分で直したい方へ</h2>
+      <p>名古屋の医院・お店向けに、Googleマップの直し方を1冊の資料（PDF）にまとめました。登録やお名前の入力なしで、そのまま読めます。</p>
+      <ul>
+        <li>最初に埋める12項目のチェック表</li>
+        <li>投稿のネタ12個と、口コミの返し方の見本</li>
+        <li>医院・歯科・治療院が気をつける決まり</li>
+        <li>1年の予定表と、お店の段階別のやることリスト</li>
+      </ul>
+      <a class="dl" href="assets/googlemap_kyokasho.pdf" target="_blank" rel="noopener">Googleマップの教科書を開く（PDF）</a>
+    </div>
   </div>
 </section>
 
