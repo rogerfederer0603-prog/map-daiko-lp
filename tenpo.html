@@ -469,7 +469,7 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FVB5EWHL50"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-FVB5EWHL50");</script>
-  <script>document.addEventListener("click",function(e){if(!e.target||!e.target.closest)return;var p=location.pathname,en=p.indexOf("partner")>-1?"partner":p.indexOf("tenpo")>-1?"tenpo":"other";var f=e.target.closest('a[href*="forms.gle"]');if(f){var pos=f.closest(".sticky")?"sticky":f.closest(".cta-row")?"fv":f.closest(".cta")?"bottom":"text";if(typeof gtag==="function"){gtag("event","form_click",{link_url:f.href,cta_text:(f.textContent||"").trim().slice(0,90),page_path:p,entry:en,cta_position:pos,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","form_click");clarity("set","entry",en);clarity("set","cta_position",pos);}return;}var d=e.target.closest('a[href$=".pdf"]');if(d){if(typeof gtag==="function"){gtag("event","doc_download",{link_url:d.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","doc_download");}return;}var m=e.target.closest('a[href^="mailto:"]');if(m){if(typeof gtag==="function"){gtag("event","mail_click",{link_url:m.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","mail_click");}}});</script>
+  <script>document.addEventListener("click",function(e){if(!e.target||!e.target.closest)return;var p=location.pathname,en=p.indexOf("partner")>-1?"partner":p.indexOf("tenpo")>-1?"tenpo":"other";var f=e.target.closest('a[href*="forms.gle"]');if(f){var pos=f.closest(".sticky")?"sticky":f.closest(".cta-row")?"fv":f.closest(".cta")?"bottom":"text";if(typeof gtag==="function"){gtag("event","form_click",{link_url:f.href,cta_text:(f.textContent||"").trim().slice(0,90),page_path:p,entry:en,cta_position:pos,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","form_click");clarity("set","entry",en);clarity("set","cta_position",pos);}return;}var l=e.target.closest('a[href*="line.me"]');if(l){var lp=l.getAttribute("data-pos")||"text";if(typeof gtag==="function"){gtag("event","line_click",{link_url:l.href,cta_text:(l.textContent||"").trim().slice(0,90),page_path:p,entry:en,cta_position:lp,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","line_click");clarity("set","cta_position",lp);}return;}var d=e.target.closest('a[href$=".pdf"]');if(d){if(typeof gtag==="function"){gtag("event","doc_download",{link_url:d.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","doc_download");}return;}var m=e.target.closest('a[href^="mailto:"]');if(m){if(typeof gtag==="function"){gtag("event","mail_click",{link_url:m.href,page_path:p,entry:en,transport_type:"beacon"});}if(typeof clarity==="function"){clarity("set","cv","mail_click");}}});</script>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y23d0knn8z");</script>
 <meta name="color-scheme" content="light">
@@ -556,6 +556,7 @@ footer{padding:22px;font-size:13px;border-top:3px solid var(--line)}
 .opt{background:#fff;border:3px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}.opt h3{font-size:19px}.opt p{font-size:15px;margin-top:6px}.opt .y{font-weight:900;font-size:17px}.opt .y small{display:block;font-size:13.5px;font-weight:700}
 .opt details{margin-top:12px;padding:10px 0 0}.opt details,.opt details:last-of-type{border-bottom:0}.opt details p{font-size:14.5px}.opt summary{font-size:15px}
 .opt dl{margin-top:8px}.opt dt{font-weight:700;border-top:1px solid #d7dcde;padding-top:8px;margin-top:8px}.opt dd{font-weight:900}
+.btn.line{background:#fff;color:var(--ink);margin-top:14px}.line-note{font-size:13.5px;line-height:1.7;margin:12px 0 0;text-align:center}
 .doc{font-size:14.5px;margin-top:16px}footer a{display:inline-block;margin:0 12px 4px 0;padding:4px 0}
 </style>
 </head>
@@ -593,7 +594,7 @@ footer{padding:22px;font-size:13px;border-top:3px solid var(--line)}
 </div>
 <p class="tag">※よくある状態の例です</p>
 <p style="margin:10px 0 20px">毎週の投稿と口コミの返信を、こちらで書きます。お客様には、出す前の承認だけをお願いします。</p>
-<div class="cta-row"><a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener"><small>無料・1分で申し込み</small>今の状態を見てもらう</a></div>
+<div class="cta-row"><a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener"><small>無料・1分で申し込み</small>今の状態を見てもらう</a><a class="btn line" data-pos="fv" href="https://line.me/R/ti/p/@428zwlwm" target="_blank" rel="noopener"><small>無料・LINEで受け取り</small>口コミの返信文を3件もらう</a></div>
 <p class="price">月20,000円（税込）・初期費用0円・1か月単位</p><p class="doc"><a href="assets/googlemap_kyokasho.pdf" target="_blank" rel="noopener">まず自分で直したい方へ：Googleマップの教科書（無料・PDF）</a></p>
 </section>
 
@@ -627,7 +628,9 @@ footer{padding:22px;font-size:13px;border-top:3px solid var(--line)}
 <p class="habit">低評価の口コミを、放っておけない</p><span class="so">だから</span>
 <h3><span>新着の全部に返信文を書く</span></h3>
 <div class="win"><header><span>口コミの返信</span><span>架空の店の見本</span></header><div><p><span class="star" aria-label="星2つ">★★☆☆☆</span><br>予約したのに30分近く待たされた。施術は良かったけど残念。</p><p class="bub" style="margin:12px 0 0">長くお待たせしてしまい申し訳ございませんでした。現在は予約枠の間隔を見直し、同じことが起きないよう改めています。</p></div></div>
-<p>厳しい口コミほど、言い返さずに書きます。読むのは、次に来るお客様だからです。</p></div>
+<p>厳しい口コミほど、言い返さずに書きます。読むのは、次に来るお客様だからです。</p>
+<p>まだ返していない口コミがあれば、返信文を3件お作りします。契約は要りません。</p>
+<a class="btn line" data-pos="review" href="https://line.me/R/ti/p/@428zwlwm" target="_blank" rel="noopener"><small>無料・LINEで受け取り</small>口コミの返信文を3件もらう</a><p class="line-note">追加したら「口コミ」と送ってください。<br>LINEの名前は「AIと集客の相談窓口」です。</p></div>
 
 <section id="shigoto" data-s style="border-top:3px solid var(--line)"><h2 class="sec">毎月やること</h2>
 <ul class="do"><li><b>週次投稿</b>週1回、季節やメニューに合わせて書きます</li><li><b>写真の掲載</b>お預かりした写真を計画的に載せます</li><li><b>商品・サービスの登録</b>新メニューを写真つきで足します</li><li><b>口コミ返信</b>新着のすべてに返信文を作ります</li><li><b>情報の手入れ</b>営業時間・説明文・カテゴリを整えます</li><li><b>月次レポート</b>作業と反応をA4の2ページにまとめます</li><li><b>月1回の点検</b>マップ・HP・AI検索での見え方を確かめます</li></ul>
@@ -684,7 +687,7 @@ footer{padding:22px;font-size:13px;border-top:3px solid var(--line)}
 <details><summary>勝手に変な投稿をされないか不安です</summary><p>公開前にすべてお客様の承認を通します。承認のない投稿は公開されません。加えて週1回、予約された投稿を承認済みの文と機械で1字ずつ突き合わせ、重複・日付の抜けも確かめたうえで、最後に私が目で確認します。</p></details>
 <details><summary>どんな業種に対応していますか？</summary><p>お客様が来る医院・お店全般です（医院・歯科・治療院・飲食・美容・小売など）。なお、すでに運用中の店舗と同一エリア・同一業種のご依頼は、利益相反になるためお断りする場合があります。</p></details></section>
 
-<section class="end cta" id="check" data-s><svg viewBox="0 0 200 270" aria-hidden="true"><use href="#kakari"/></svg><h2 class="sec" style="margin:0">まず、今の状態を<br>見せてください</h2><p>医院名・店名を送っていただくだけです。<br>依頼に至らなくても、まったく構いません。営業電話はしません。</p><a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener"><small>無料・1分で申し込み</small>今の状態を見てもらう</a><p class="doc"><a href="assets/googlemap_kyokasho.pdf" target="_blank" rel="noopener">まず自分で直したい方へ：Googleマップの教科書（無料・PDF）</a></p><p class="doc">フォームが使えない場合は <a href="mailto:rogerfederer0603@gmail.com?subject=【無料チェック希望】Googleマップ運用について">メール</a> でも受け付けています。</p></section>
+<section class="end cta" id="check" data-s><svg viewBox="0 0 200 270" aria-hidden="true"><use href="#kakari"/></svg><h2 class="sec" style="margin:0">まず、今の状態を<br>見せてください</h2><p>医院名・店名を送っていただくだけです。<br>依頼に至らなくても、まったく構いません。営業電話はしません。</p><a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener"><small>無料・1分で申し込み</small>今の状態を見てもらう</a><a class="btn line" data-pos="bottom" href="https://line.me/R/ti/p/@428zwlwm" target="_blank" rel="noopener"><small>無料・LINEで受け取り</small>口コミの返信文を3件もらう</a><p class="line-note">追加したら「口コミ」と送ってください。<br>LINEの名前は「AIと集客の相談窓口」です。</p><p class="doc"><a href="assets/googlemap_kyokasho.pdf" target="_blank" rel="noopener">まず自分で直したい方へ：Googleマップの教科書（無料・PDF）</a></p><p class="doc">フォームが使えない場合は <a href="mailto:rogerfederer0603@gmail.com?subject=【無料チェック希望】Googleマップ運用について">メール</a> でも受け付けています。</p></section>
 <footer><a href="./">トップ</a><a href="partner.html">制作会社の方</a><a href="agency.html">広告代理店の方</a><a href="privacy.html">プライバシーポリシー</a><a href="tokushoho.html">特定商取引法に基づく表示</a><a href="https://support.google.com/business/answer/7163406" target="_blank" rel="noopener">Googleの案内：サードパーティと連携してビジネス プロフィールを管理するためのヒント</a><br>© 2026 Googleマップ運用代行（遠藤大輝）</footer>
 </div>
 <div class="sp sticky"><a class="btn" href="https://forms.gle/UBhyUxj9MVNNPKtt7" target="_blank" rel="noopener">無料で今の状態を見てもらう</a></div>
